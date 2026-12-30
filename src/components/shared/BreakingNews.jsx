@@ -26,9 +26,9 @@ const news = [
 
 const BreakingNews = () => {
     return (
-        <div className='my-10 bg-gray-200 rounded-xl p-5 flex flex-col-reverse md:flex-row items-center justify-center gap-5 md:max-w-3/4 mx-auto'>
+        <div className='my-10 bg-gray-200 rounded-xl p-5 flex flex-col-reverse md:flex-row items-center justify-center gap-5'>
             <button className='btn border-none shadow-none text-white bg-[#D72050]'>Latest News</button>
-            <Marquee pauseOnHover={true}>
+            <Marquee pauseOnHover={true} speed={70}>
                 <div className='flex space-x-10'>
                     {
                         news.map((n) => <p key={n.id}>{n.title}</p>)
